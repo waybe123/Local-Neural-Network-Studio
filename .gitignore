@@ -1,0 +1,12 @@
+runs/
+data/
+*.pt
+*.exe
+*.zip
+*.log
+__pycache__/
+session.txt
+rt/
+*.onnx
+*.safetensors
+
